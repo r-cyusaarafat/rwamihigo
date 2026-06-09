@@ -100,7 +100,6 @@ import '@fontsource/poppins/700.css'
                     <br>please try furni products
                 </p>
                 </div>
-
                 </div>
             </div>
         </div>
@@ -122,7 +121,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 23px 60px;
-    background-color: #47634D;
+    background-color: hsl(134, 21%, 37%);
     border-top: 0;
     position: sticky;
     top: 0;
@@ -199,7 +198,7 @@ body {
 .down{
     padding: 110px 59px;
     width: 100%;
-    height: 80vh;
+    height: 80%;
 }
 .des h2{
     font-weight: 500;
@@ -258,5 +257,12 @@ button{
 .first{
     margin-right: 70px;
 }
-
+.s p{
+    font-weight:0.00%;
+    margin-left: 650px;
+     font-size: 25px;
+    margin: bottom 10%;
+     display: flex;
+    color: #000;
+}
 </style>
